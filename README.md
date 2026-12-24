@@ -1,35 +1,40 @@
-# 👋 Hi, I'm Junior Alves
+# Hi, I'm Ednaldo Alves (Junior) 👋
 
-Frontend Developer with solid experience building **scalable, high-performance web applications**, focused on **clean architecture, maintainability, and user experience**.
+Full Stack Developer focused on front-end, based in São Paulo, Brazil.
+I have 5+ years of experience building production web applications with **React, JavaScript and TypeScript**.
 
-Currently working as a **Frontend Developer**, contributing to large-scale applications and e-commerce platforms, collaborating closely with product, backend, and design teams.
+- 🏥 Currently at **Hapvida NotreDame Intermédica**, working on a member portal with around 16 million users
+- 🛒 Previously built VTEX e-commerce projects, including cart and checkout rules
+- 🚀 Creator of [**Corttio**](https://corttio.app), a scheduling SaaS for barbers
 
----
+## Tech stack
 
-## 🚀 About Me
+| Area | Tools |
+|---|---|
+| **Front-end** | React, TypeScript, JavaScript, Next.js, Tailwind CSS, styled-components, Material UI, Radix UI |
+| **State and forms** | TanStack Query, Zustand, React Hook Form, Zod |
+| **Back-end** | Node.js, REST APIs, GraphQL, PostgreSQL, Supabase, Stripe |
+| **Testing and quality** | Vitest, Cypress, Playwright, SonarQube, Datadog, CI/CD |
 
-- 💻 Frontend Developer with **4+ years of experience**
-- 🧠 Strong focus on **React ecosystem and modern frontend architecture**
-- ⚙️ Experience with **high-traffic, production-grade applications**
-- 🧪 Advocate for **testable, predictable, and maintainable code**
-- 🌎 Based in **São Paulo, Brazil**
-- 📈 Interested in **performance, DX, and scalable UI systems**
+## Featured project
 
-## 🧩 What I Care About
+### [Corttio](https://corttio.app)
 
-- Clean and predictable component APIs  
-- Avoiding unnecessary complexity (simple > clever)  
-- Well-structured state management  
-- Reusable and scalable UI patterns  
-- Automated testing as part of the development process  
+Scheduling SaaS for independent barbers, designed and built by me from the database to the interface. The source code is private.
 
----
+- Subscriptions with Stripe: checkout, verified webhooks and protection against duplicate charges
+- Public online booking and passwordless login with an e-mail code
+- Data isolation between accounts with PostgreSQL Row Level Security
+- Around 400 automated tests with Vitest and Playwright, including accessibility checks
 
-## 📫 How to Reach Me
+**Stack:** Next.js, React, TypeScript, Supabase, Stripe, Zod, Tailwind CSS
+
+## Previous GitHub account
+
+My earlier work, from 2019 to 2025, is at [**@JuniorAlvess**](https://github.com/JuniorAlvess). It holds mostly study projects and coding challenges, and shows how I started.
+I no longer have access to that account, so **this is my only active profile**.
+
+## Contact
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/ejalves/)
-- 📧 Email: _junioralves.jav@gmail.com_
-
----
-
-⭐ Feel free to explore my repositories and reach out if you'd like to connect or collaborate.
+- 📧 [junioralves.jav@gmail.com](mailto:junioralves.jav@gmail.com)
